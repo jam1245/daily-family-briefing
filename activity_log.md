@@ -288,3 +288,4 @@ Updated every morning by GitHub Actions.
 | 2026-11-29 | 19:59 UTC | Daily briefing scheduled | ✅ Active |
 | 2026-12-01 | 01:15 UTC | Daily briefing scheduled | ✅ Active |
 | 2026-12-02 | 10:15 UTC | Daily briefing scheduled | ✅ Active |
+| 2026-12-03 | 14:36 UTC | Daily briefing scheduled | ✅ Active |
